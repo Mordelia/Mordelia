@@ -12,17 +12,13 @@ Hey! I am Mordelia. I like messing around with all kinds of tech stuff — progr
 
 ## GitHub Stats
 
-<table>
-    <tbody>
-        <tr border="none">
-            <td width="50%" align="center">
-                <img src="https://readme-stats-fork-mauve.vercel.app/api/?username=Mordelia&theme=dark&show_icons=true">
-                <img alt="Mark streak" src="https://github-readme-streak-stats-five-roan.vercel.app?user=Mordelia&theme=dark">
-                <img src="https://readme-stats-fork-mauve.vercel.app/api/top-langs/?username=Mordelia&theme=dark&hide_border=false&no-bg=true&no-frame=true">
-            </td>        
-        </tr>
-    </tbody>
-</table>
+<div align="center">
+    <img src="https://readme-stats-fork-mauve.vercel.app/api/?username=Mordelia&theme=dark&show_icons=true" />
+    <br>
+    <img alt="Mark streak" src="https://github-readme-streak-stats-five-roan.vercel.app?user=Mordelia&theme=dark" />
+    <br>
+    <img src="https://readme-stats-fork-mauve.vercel.app/api/top-langs/?username=Mordelia&theme=dark&hide_border=false&no-bg=true&no-frame=true" />
+</div>
 
 ## Others
 
